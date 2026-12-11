@@ -35,7 +35,7 @@ I build backend services with clear ownership, authorization, and reliability bo
 ### PrepSense
 **AI-powered mock interviews and placement readiness.**
 
-<a href="https://prepsense-mhnn.onrender.com/"><img src="https://prepsense-mhnn.onrender.com/og-image.png" alt="PrepSense interview preparation platform preview" width="100%" /></a>
+<a href="https://prepsense-mhnn.onrender.com/"><img src="./prepsense.png" alt="PrepSense interview preparation platform preview" width="100%" /></a>
 
 - Added JWT and bcrypt authentication with session ownership checks to block cross-user access.
 - Added live database role checks so admin privilege revocation takes effect immediately.
@@ -102,17 +102,6 @@ I build backend services with clear ownership, authorization, and reliability bo
 <img src="https://img.shields.io/badge/Palo%20Alto-Cybersecurity%20%26%20Network%20Security-2dd4bf?style=flat-square&logo=paloaltonetworks&logoColor=2dd4bf&labelColor=0d1117" alt="Palo Alto cybersecurity and network security" />
 <img src="https://img.shields.io/badge/Red%20Hat-Linux%20SysAdmin%20I%20%26%20II-2dd4bf?style=flat-square&logo=redhat&logoColor=2dd4bf&labelColor=0d1117" alt="Red Hat Linux System Administration I and II" />
 </p>
-
-## `~/stats`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pratyushm206&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9" alt="GitHub contribution and repository statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratyushm206&layout=compact&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9" alt="Most-used programming languages on GitHub" />
-<br/>
-<img src="https://streak-stats.demolab.com/?user=pratyushm206&theme=dark&hide_border=true&background=0d1117&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="GitHub contribution streak" />
-
-</div>
 
 ## `~/contact`
 
